@@ -1,0 +1,170 @@
+.sp-nav { min-height: 0; flex: 1; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.sp-nav-group { display: flex; flex-direction: column; gap: 3px; margin-bottom: 12px; }
+.sp-nav-heading { padding: 12px 11px 5px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: 0.08em; }
+.sp-nav-link { min-height: 40px; padding-block: 8px; font-size: 13px; }
+.sp-global-search button { border: 0; background: transparent; color: inherit; font: inherit; }
+.sp-global-search .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.sp-global-search .sr-only:focus-visible { position: static; width: auto; height: auto; margin: 0; overflow: visible; clip: auto; white-space: normal; }
+.sp-status.available, .sp-status-neutral { background: var(--slate-soft); border: 1px solid color-mix(in srgb, var(--slate) 22%, transparent); color: var(--slate); }
+.sp-map-node.available { opacity: 1; }
+.sp-map-node.available .sp-map-index { border-color: color-mix(in srgb, var(--slate) 22%, transparent); background: var(--slate-soft); color: var(--slate); }
+.sp-mission { background: radial-gradient(circle at 86% 18%, rgb(15 165 150 / 28%), transparent 17rem), linear-gradient(124deg, #2b359e 0%, #3846d6 60%, #3d4d7a 100%); border-color: rgb(56 70 214 / 32%); box-shadow: 0 18px 40px rgb(56 70 214 / 18%); }
+.sp-mission-side { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.18); }
+.sp-mission .sp-btn-light { color: #3846d6; }
+
+.sp-path-explorer {
+  margin-bottom: 26px;
+  padding: clamp(16px, 2.3vw, 28px);
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--brand-soft) 76%, transparent), transparent 58%), var(--surface);
+}
+.sp-path-explorer > .sp-card-header { align-items: flex-start; margin-bottom: 12px; }
+.sp-path-explorer .sp-card-header h2 { margin: 5px 0 0; font-size: clamp(18px, 2vw, 23px); }
+.sp-scene-hint, .sp-scene-note { margin: 0; color: var(--muted); font-size: 12px; }
+.sp-three-stage {
+  position: relative;
+  height: clamp(230px, 32vw, 340px);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: radial-gradient(ellipse at center, var(--surface) 0%, var(--surface-2) 100%);
+  perspective: 900px;
+}
+.sp-three-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y; cursor: grab; }
+.sp-three-canvas:active { cursor: grabbing; }
+.sp-three-stage.is-rendered .sp-three-fallback, .sp-challenge-mark.is-rendered .sp-identity-fallback { opacity: 0; }
+.sp-three-fallback { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; transition: opacity 180ms ease; }
+.sp-fallback-orbit { position: absolute; width: 46%; aspect-ratio: 1; border: 1px solid color-mix(in srgb, var(--brand) 18%, transparent); border-radius: 50%; transform-style: preserve-3d; }
+.sp-fallback-orbit.orbit-a { transform: rotateX(65deg) rotateZ(-20deg); }
+.sp-fallback-orbit.orbit-b { width: 38%; border-color: color-mix(in srgb, var(--accent) 32%, transparent); transform: rotateY(68deg) rotateZ(35deg); }
+.sp-fallback-core { z-index: 1; width: 62px; height: 62px; display: grid; place-items: center; border: 1px solid color-mix(in srgb, var(--brand) 35%, var(--line)); border-radius: 20px; background: var(--surface); color: var(--brand); box-shadow: 0 12px 32px color-mix(in srgb, var(--brand) 14%, transparent); font-size: 12px; font-weight: 800; direction: ltr; }
+.sp-fallback-dot { position: absolute; width: 14px; height: 14px; border: 2px solid var(--surface); border-radius: 50%; background: var(--brand-2); box-shadow: 0 0 0 1px color-mix(in srgb, var(--brand) 25%, transparent); }
+.sp-fallback-dot.dot-a { inset-inline-start: 28%; inset-block-start: 27%; }
+.sp-fallback-dot.dot-b { inset-inline-end: 27%; inset-block-start: 23%; background: var(--accent); }
+.sp-fallback-dot.dot-c { inset-inline-start: 23%; inset-block-end: 28%; background: var(--accent); }
+.sp-fallback-dot.dot-d { inset-inline-end: 24%; inset-block-end: 30%; }
+.sp-fallback-dot.dot-e { inset-inline-start: 49%; inset-block-start: 13%; }
+.sp-fallback-dot.dot-f { inset-inline-end: 49%; inset-block-end: 12%; background: var(--accent); }
+
+.sp-scene-controls { position: absolute; z-index: 2; inset-block-start: 12px; inset-inline-end: 12px; display: flex; gap: 6px; }
+.sp-scene-control { min-width: 36px; min-height: 36px; display: grid; place-items: center; padding: 0 9px; border: 1px solid var(--line); border-radius: 9px; background: color-mix(in srgb, var(--surface) 92%, transparent); color: var(--ink); font: inherit; font-size: 14px; cursor: pointer; }
+.sp-scene-control:hover { border-color: var(--brand); color: var(--brand); }
+.sp-scene-control:focus-visible, .sp-global-search:focus-within, .sp-global-search button:focus-visible { outline: 3px solid color-mix(in srgb, var(--sp-focus) 38%, transparent); outline-offset: 2px; }
+.sp-path-selected { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 2px 6px; }
+.sp-path-selected > div { display: grid; gap: 3px; }
+.sp-path-selected strong { font-size: 16px; }
+.sp-path-selected [data-sp-selected-stage] { color: var(--muted); font-size: 12px; }
+.sp-scene-note { margin-top: 8px; }
+.sp-accessible-path .sp-card-header { align-items: flex-end; }
+.sp-accessible-path .sp-card-header p { margin: 5px 0 0; font-size: 12px; }
+
+.sp-progress-detail > .sp-card { min-width: 0; padding: clamp(18px, 3vw, 28px); }
+.sp-progress-detail-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.sp-progress-detail-head h2 { margin: 6px 0 0; font-size: 19px; }
+.sp-progress-total { color: var(--brand); font-size: 14px; font-weight: 800; direction: ltr; }
+.sp-progress-track { height: 11px; margin-top: 30px; overflow: hidden; border-radius: 99px; background: var(--surface-3); }
+.sp-progress-track i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--brand), var(--accent)); transition: width 260ms ease; }
+.sp-progress-scale { display: flex; justify-content: space-between; gap: 14px; margin-top: 10px; color: var(--muted); font-size: 12px; }
+.sp-progress-scale strong { color: var(--ink); }
+
+.sp-coach-unavailable { min-height: 260px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 12px; padding: clamp(20px, 4vw, 38px); }
+.sp-coach-unavailable h2, .sp-trainers-empty h2 { margin: 0; font-size: 20px; }
+.sp-coach-unavailable p, .sp-trainers-empty p { max-width: 62ch; margin: 0; color: var(--muted); line-height: 1.75; }
+.sp-context-link { display: inline-block; margin-top: 10px; color: var(--brand); font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.sp-trainers-empty { min-height: 240px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 14px; padding: clamp(20px, 4vw, 36px); }
+
+.sp-challenge-mark { position: relative; overflow: hidden; transform-style: preserve-3d; perspective: 550px; }
+.sp-challenge-mark > canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.sp-identity-fallback { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; transition: opacity 180ms ease; }
+.sp-status.available { background: var(--surface-2); }
+
+:root[data-theme="dark"] .sp-path-explorer { background: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--brand) 16%, transparent), transparent 62%), var(--surface); }
+:root[data-theme="dark"] .sp-three-stage { background: radial-gradient(ellipse at center, var(--surface) 0%, var(--surface-2) 100%); }
+:root[data-theme="dark"] .sp-map-node.current { background: color-mix(in srgb, var(--brand) 16%, var(--surface)); border-color: color-mix(in srgb, var(--brand) 50%, var(--line)); }
+:root[data-theme="dark"] .sp-map-node.available .sp-map-index { background: var(--surface-2); color: var(--slate); border-color: var(--line); }
+
+@media (max-width: 840px) {
+  .sp-nav { display: none; }
+  .sp-global-search.is-search-open { position: absolute; inset-inline-end: 98px; width: min(240px, calc(100vw - 158px)); padding-inline: 10px; background: var(--surface); box-shadow: var(--shadow-sm); }
+  .sp-global-search.is-search-open input { display: block; }
+  .sp-path-explorer > .sp-card-header { flex-direction: column; }
+  .sp-three-stage { height: 270px; }
+}
+@media (max-width: 480px) {
+  .sp-path-explorer { padding: 14px; }
+  .sp-three-stage { height: 232px; }
+  .sp-path-selected { align-items: flex-start; flex-direction: column; }
+  .sp-path-selected .sp-btn { align-self: stretch; justify-content: center; }
+  .sp-progress-detail-head h2 { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sp-progress-track i, .sp-three-fallback, .sp-identity-fallback { transition: none; }
+}
+
+.sp-skill-card, .sp-map-node, .sp-level-card, .sp-metric, .sp-passport-skill {
+  transform-style: preserve-3d;
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+.sp-skill-card.is-tilted, .sp-map-node.is-tilted, .sp-level-card.is-tilted, .sp-metric.is-tilted, .sp-passport-skill.is-tilted {
+  transform: perspective(900px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translateY(-2px);
+  box-shadow: 0 12px 24px rgba(30, 36, 51, 0.1);
+}
+.auth-local-note {
+  margin: 0 auto 18px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--brand);
+  border-radius: 10px;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+:root[data-theme="dark"] .sp-mission {
+  background: radial-gradient(circle at 86% 18%, rgb(15 165 150 / 24%), transparent 17rem), linear-gradient(124deg, #21297a 0%, #3846d6 60%, #2f3a59 100%);
+  border-color: rgb(139 149 255 / 28%);
+}
+
+@media (max-width: 840px) {
+  .sp-global-search.is-search-open { z-index: 5; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sp-skill-card, .sp-map-node, .sp-level-card, .sp-metric, .sp-passport-skill { transition: none; }
+  .sp-skill-card.is-tilted, .sp-map-node.is-tilted, .sp-level-card.is-tilted, .sp-metric.is-tilted, .sp-passport-skill.is-tilted { transform: none; box-shadow: none; }
+}
+.contact-local-note {
+  margin: 18px 0;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 11px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+.avatar-initial {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  border-radius: inherit;
+  background: linear-gradient(145deg, var(--brand-soft), var(--accent-soft));
+  color: var(--brand);
+  font-size: 1em;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.nav-user-av .avatar-initial { font-size: 13px; }
+.user-avatar-big .avatar-initial { font-size: 30px; }
+.guest-avatar-preview .avatar-initial { font-size: 26px; }
+.sp-level-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 9px; color: var(--muted); font-size: 11px; }
+.sp-level-meta small { padding: 3px 8px; border-radius: 20px; background: var(--slate-soft); color: var(--slate); font-size: 10px; font-weight: 700; }
+.sp-level-card.assessed { border-color: color-mix(in srgb, var(--accent) 42%, var(--line)); }
+.sp-level-card.assessed .sp-level-dot { background: var(--accent-soft); color: var(--accent-text); border-color: color-mix(in srgb, var(--accent) 36%, transparent); }
+.sp-level-card.assessed .sp-level-meta small,
+.sp-level-card.completed .sp-level-meta small { background: var(--accent-soft); color: var(--accent-text); }
+.sp-level-card.notAssessed { opacity: 0.82; }
+.sp-level-card.completed .sp-level-dot { background: var(--accent-soft); color: var(--accent-text); border-color: color-mix(in srgb, var(--accent) 36%, transparent); }
+.sp-level-card.current .sp-level-dot { background: var(--brand-soft); color: var(--brand); }
+.sp-level-card.current .sp-level-meta small { background: var(--brand-soft); color: var(--brand); }

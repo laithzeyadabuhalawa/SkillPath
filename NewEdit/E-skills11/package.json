@@ -1,0 +1,12 @@
+{
+  "name": "skillpath",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SkillPath frontend and backend workspace",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "npm --prefix Backend run dev",
+    "install:backend": "npm --prefix Backend install",
+    "start:server": "npm --prefix Backend start"
+  }
+}

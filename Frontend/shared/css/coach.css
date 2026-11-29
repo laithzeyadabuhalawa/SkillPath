@@ -1,0 +1,532 @@
+.sp-coach-page {
+  --coach-panel: #fffefa;
+  --coach-composer: #fbfaf6;
+  --coach-user: #f1eee8;
+  --coach-border: #e9e5dc;
+  max-width: 1120px;
+}
+
+.sp-coach-page-header {
+  margin-bottom: 24px;
+}
+
+.sp-coach-page-header h1 {
+  font-family: Georgia, "Times New Roman", var(--sp-font-body);
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+}
+
+.sp-coach-page-header p {
+  max-width: 58ch;
+  margin-top: 9px;
+  line-height: 1.7;
+}
+
+.sp-coach-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 250px;
+  align-items: stretch;
+  gap: 20px;
+}
+
+.sp-coach-thread {
+  min-width: 0;
+  min-height: min(680px, calc(100dvh - 210px));
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-color: var(--coach-border);
+  border-radius: 20px;
+  background: var(--coach-panel);
+  box-shadow: 0 16px 48px rgb(42 35 25 / 6%);
+}
+
+.sp-coach-thread-head {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 19px 22px;
+  border-bottom: 1px solid var(--coach-border);
+}
+
+.sp-coach-avatar,
+.sp-coach-context-mark {
+  width: 42px;
+  height: 42px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--brand) 14%, var(--coach-border));
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--brand) 7%, var(--coach-panel));
+  color: var(--brand);
+}
+
+.sp-coach-avatar .icon,
+.sp-coach-context-mark .icon {
+  width: 20px;
+  height: 20px;
+}
+
+.sp-coach-avatar .sp-coach-logo,
+.sp-coach-welcome-mark .sp-coach-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.sp-coach-thread-title {
+  min-width: 0;
+  flex: 1;
+}
+
+.sp-coach-thread-title h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.sp-coach-thread-title p {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.sp-coach-thread-head .sp-status {
+  width: auto;
+  height: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.sp-coach-thread-head .sp-status::before {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  content: "";
+}
+
+.sp-coach-messages {
+  flex: 1;
+  min-height: 250px;
+  max-height: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+  overflow-y: auto;
+  padding: 28px clamp(18px, 4vw, 44px);
+  scroll-behavior: smooth;
+  scrollbar-color: var(--line) transparent;
+}
+
+.sp-message {
+  max-width: min(82%, 72ch);
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.sp-message.user {
+  align-self: flex-end;
+  max-width: min(82%, 64ch);
+  padding: 11px 15px;
+  border: 1px solid var(--coach-border);
+  border-radius: 17px 17px 4px 17px;
+  background: var(--coach-user);
+  color: var(--ink);
+}
+
+.sp-coach-welcome {
+  width: min(100%, 620px);
+  margin: auto;
+  padding: 28px 8px;
+  text-align: center;
+}
+
+.sp-coach-welcome-mark {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 17px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--coach-border);
+  border-radius: 17px;
+  background: var(--coach-composer);
+  color: var(--brand);
+}
+
+.sp-coach-welcome-mark .icon {
+  width: 23px;
+  height: 23px;
+}
+
+.sp-coach-welcome h3 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", var(--sp-font-body);
+  font-size: clamp(23px, 3vw, 30px);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.35;
+}
+
+.sp-coach-welcome p {
+  max-width: 48ch;
+  margin: 9px auto 22px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.sp-coach-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.sp-coach-suggestion {
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid var(--coach-border);
+  border-radius: 999px;
+  background: var(--coach-panel);
+  color: var(--ink);
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.45;
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease, transform 150ms ease;
+}
+
+.sp-coach-suggestion:hover {
+  transform: translateY(-1px);
+  border-color: color-mix(in srgb, var(--brand) 38%, var(--coach-border));
+  background: color-mix(in srgb, var(--brand) 5%, var(--coach-panel));
+}
+
+.sp-coach-suggestion:focus-visible,
+.sp-coach-input textarea:focus-visible,
+.sp-coach-input button:focus-visible,
+.sp-coach-context a:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--brand) 34%, transparent);
+  outline-offset: 3px;
+}
+
+.sp-coach-input {
+  margin-top: 0;
+  padding: 13px 18px 17px;
+  border-top: 1px solid var(--coach-border);
+}
+
+.sp-coach-composer {
+  padding: 12px 13px 9px;
+  border: 1px solid var(--coach-border);
+  border-radius: 17px;
+  background: var(--coach-composer);
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.sp-coach-composer:focus-within {
+  border-color: color-mix(in srgb, var(--brand) 52%, var(--coach-border));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 10%, transparent);
+}
+
+.sp-coach-input textarea {
+  width: 100%;
+  min-height: 42px;
+  max-height: 160px;
+  display: block;
+  resize: none;
+  overflow-y: auto;
+  padding: 3px 4px 8px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.sp-coach-input textarea::placeholder {
+  color: var(--muted);
+  opacity: 0.8;
+}
+
+.sp-coach-composer-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 5px;
+}
+
+.sp-coach-composer-footer > span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.sp-coach-composer-footer .sp-btn {
+  min-height: 38px;
+  padding: 7px 13px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.sp-coach-composer-footer .icon {
+  width: 16px;
+  height: 16px;
+}
+
+.sp-coach-composer-footer .sp-btn:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.sp-coach-error {
+  margin: 0 18px 10px;
+  padding: 9px 12px;
+  border: 1px solid color-mix(in srgb, var(--danger) 24%, transparent);
+  border-radius: 10px;
+  background: var(--danger-soft);
+  font-size: 13px;
+}
+
+.sp-coach-typing {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sp-coach-typing > span {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.sp-coach-typing i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--muted);
+  animation: sp-coach-pulse 1.1s ease-in-out infinite;
+}
+
+.sp-coach-typing i:nth-child(2) { animation-delay: 120ms; }
+.sp-coach-typing i:nth-child(3) { animation-delay: 240ms; }
+
+@keyframes sp-coach-pulse {
+  0%, 60%, 100% { opacity: 0.35; transform: translateY(0); }
+  30% { opacity: 0.9; transform: translateY(-3px); }
+}
+
+.sp-coach-context {
+  align-self: stretch;
+  padding: 21px 19px;
+  border-color: var(--coach-border);
+  border-radius: 18px;
+  background: var(--coach-panel);
+}
+
+.sp-coach-context-mark {
+  width: 39px;
+  height: 39px;
+  margin-top: 23px;
+  border-radius: 13px;
+}
+
+.sp-coach-context-label {
+  margin: 14px 0 5px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sp-coach-context h2 {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.sp-coach-context-description {
+  margin: 7px 0 14px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.sp-coach-level {
+  display: inline-flex;
+  padding: 5px 9px;
+  border: 1px solid var(--coach-border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.sp-coach-context .sp-context-link {
+  width: 100%;
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.sp-coach-context .sp-context-link + .sp-context-link {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--coach-border);
+}
+
+.sp-coach-context .icon {
+  width: 15px;
+  height: 15px;
+}
+
+html[lang="ar"] .sp-coach-page-header h1,
+html[lang="ar"] .sp-coach-welcome h3 {
+  font-family: var(--sp-font-body), Tahoma, serif;
+  letter-spacing: 0;
+}
+
+:root[data-theme="dark"] .sp-coach-page {
+  --coach-panel: #1b2229;
+  --coach-composer: #151c22;
+  --coach-user: #252e35;
+  --coach-border: #303b44;
+}
+
+:root[data-theme="dark"] .sp-coach-thread {
+  box-shadow: 0 16px 48px rgb(0 0 0 / 16%);
+}
+
+@media (max-width: 900px) {
+  .sp-coach-layout {
+    grid-template-columns: minmax(0, 1fr) 220px;
+  }
+}
+
+@media (max-width: 720px) {
+  .sp-coach-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sp-coach-thread {
+    min-height: min(680px, calc(100dvh - 205px));
+  }
+
+  .sp-coach-context {
+    padding: 17px;
+  }
+
+  .sp-coach-context-mark {
+    margin-top: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sp-coach-page-header h1 {
+    font-size: 33px;
+  }
+
+  .sp-coach-thread {
+    min-height: min(650px, calc(100dvh - 180px));
+    border-radius: 16px;
+  }
+
+  .sp-coach-thread-head {
+    align-items: flex-start;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .sp-coach-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 12px;
+  }
+
+  .sp-coach-thread-title h2 {
+    font-size: 13px;
+  }
+
+  .sp-coach-thread-title p {
+    font-size: 11px;
+  }
+
+  .sp-coach-thread-head .sp-status {
+    max-width: 115px;
+    padding: 5px 8px;
+    font-size: 10px;
+    white-space: normal;
+  }
+
+  .sp-coach-messages {
+    padding: 22px 16px;
+  }
+
+  .sp-message,
+  .sp-message.user {
+    max-width: 92%;
+    font-size: 14px;
+  }
+
+  .sp-coach-welcome {
+    padding: 18px 0;
+  }
+
+  .sp-coach-suggestions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .sp-coach-suggestion {
+    border-radius: 13px;
+    text-align: start;
+  }
+
+  .sp-coach-input {
+    padding: 11px 12px 13px;
+  }
+
+  .sp-coach-composer {
+    padding: 10px 10px 8px;
+    border-radius: 14px;
+  }
+
+  .sp-coach-composer-footer > span {
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sp-coach-suggestion,
+  .sp-coach-typing i {
+    animation: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+Backend/node_modules/
+Securty/.env
+Data/SkillPath.db
+Data/SkillPath.db-shm
+Data/SkillPath.db-wal
+Data/Uploads/*
+!Data/Uploads/.gitkeep
+.DS_Store
