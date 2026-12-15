@@ -1,46 +1,96 @@
-# 🎯 SkillPath
+<div align="center">
 
-> **Bilingual (AR ⇄ EN) learning platform for building practical personal, social, and professional skills — guided by a seven-skill development framework.**
+<!-- ═══════════════ HERO ═══════════════ -->
 
-![Status](https://img.shields.io/badge/status-active-brightgreen)
-![Language](https://img.shields.io/badge/i18n-Arabic%20%7C%20English-blue)
-![Backend](https://img.shields.io/badge/backend-Node.js%2022.13%2B-339933?logo=node.js&logoColor=white)
-![Database](https://img.shields.io/badge/database-SQLite-003B57?logo=sqlite&logoColor=white)
-![AI](https://img.shields.io/badge/AI-Ollama-000000)
-![Express](https://img.shields.io/badge/express-5.x-000000?logo=express)
-![License](https://img.shields.io/badge/license-Private-lightgrey)
+```text
+███████╗██╗  ██╗██╗██╗     ██╗     ██████╗  █████╗ ████████╗██╗  ██╗
+██╔════╝██║ ██╔╝██║██║     ██║     ██╔══██╗██╔══██╗╚══██╔══╝██║  ██║
+███████╗█████╔╝ ██║██║     ██║     ██████╔╝███████║   ██║   ███████║
+╚════██║██╔═██╗ ██║██║     ██║     ██╔═══╝ ██╔══██║   ██║   ██╔══██║
+███████║██║  ██╗██║███████╗███████╗██║     ██║  ██║   ██║   ██║  ██║
+╚══════╝╚═╝  ╚═╝╚═╝╚══════╝╚══════╝╚═╝     ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝
+```
 
-> 📚 **Inspired by:** *The 7 Habits of Highly Effective People* — Stephen R. Covey (first published 1998).
+### 🎯 Bilingual · Bite-sized · Beautiful
+
+**A bilingual (AR ⇄ EN) learning platform that turns a seven-skill framework into a guided learning experience for real life, study, and work.**
+
+[![Status](https://img.shields.io/badge/status-active-brightgreen?style=for-the-badge)](#)
+[![i18n](https://img.shields.io/badge/i18n-العربية%20%7C%20English-blue?style=for-the-badge)](#)
+[![Node](https://img.shields.io/badge/Node.js-22.13%2B-339933?style=for-the-badge&logo=node.js&logoColor=white)](#)
+[![Express](https://img.shields.io/badge/Express-5.x-000000?style=for-the-badge&logo=express&logoColor=white)](#)
+[![SQLite](https://img.shields.io/badge/SQLite-WAL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](#)
+[![AI](https://img.shields.io/badge/AI-Ollama-000000?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/license-Private-lightgrey?style=for-the-badge)](#)
+
+**[📖 Overview](#-overview)** · **[🚀 Quick Start](#-quick-start)** · **[🧩 Framework](#-learning-framework)** · **[🔌 API](#-api-reference)** · **[🛡️ Security](#️-security-model)** · **[🌐 Deployment](#-deployment)**
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━◆━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+> 📚 **Inspired by:** *The 7 Habits of Highly Effective People* — Stephen R. Covey (first published 1998)
+
+</div>
 
 ---
 
 ## 📑 Table of Contents
 
-1. [Overview](#-overview)
-2. [Sources & Attribution](#-sources--attribution)
-3. [Tech Stack](#️-tech-stack)
-4. [Learning Framework](#-learning-framework)
-5. [Learning Path](#️-learning-path)
-6. [Platform Features](#-platform-features)
-7. [Current Feature Notes](#️-current-feature-notes)
-8. [Architecture](#️-architecture)
-9. [Project Structure](#-project-structure)
-10. [Authentication Flow](#-authentication-flow)
-11. [API Reference](#-api-reference)
-12. [Database Schema](#️-database-schema)
-13. [Security Model](#️-security-model)
-14. [Rate Limits](#️-rate-limits)
-15. [Environment Variables](#-environment-variables)
-16. [Getting Started](#-getting-started)
-17. [Available Scripts](#-available-scripts)
-18. [Configuration](#️-configuration)
-19. [Deployment](#-deployment)
-20. [Data Retention](#-data-retention)
-21. [Troubleshooting](#-troubleshooting)
-22. [FAQ](#-faq)
-23. [Roadmap](#️-roadmap)
-24. [Contributing](#-contributing)
-25. [Changelog](#-changelog)
+<details open>
+<summary><b>Expand / collapse</b></summary>
+
+| # | Section | # | Section |
+|:-:|---|---:|:---|
+| 1 | [🎯 Why SkillPath](#-why-skillpath) | 15 | [🔧 Environment Variables](#-environment-variables) |
+| 2 | [🌍 Overview](#-overview) | 16 | [🚀 Getting Started](#-getting-started) |
+| 3 | [📚 Sources & Attribution](#-sources--attribution) | 17 | [📜 Available Scripts](#-available-scripts) |
+| 4 | [🛠️ Tech Stack](#️-tech-stack) | 18 | [⚙️ Configuration](#️-configuration) |
+| 5 | [🧭 Learning Framework](#-learning-framework) | 19 | [🌐 Deployment](#-deployment) |
+| 6 | [🛤️ Learning Path](#️-learning-path) | 20 | [💾 Data Retention](#-data-retention) |
+| 7 | [✨ Platform Features](#-platform-features) | 21 | [🧪 Testing](#-testing) |
+| 8 | [⚠️ Current Feature Notes](#️-current-feature-notes) | 22 | [♿ Accessibility](#-accessibility) |
+| 9 | [🖼️ Screenshots](#️-screenshots) | 23 | [📊 Monitoring](#-monitoring) |
+| 10 | [🏗️ Architecture](#️-architecture) | 24 | [🩺 Troubleshooting](#-troubleshooting) |
+| 11 | [📁 Project Structure](#-project-structure) | 25 | [❓ FAQ](#-faq) |
+| 12 | [🔐 Authentication Flow](#-authentication-flow) | 26 | [🗺️ Roadmap](#️-roadmap) |
+| 13 | [🔌 API Reference](#-api-reference) | 27 | [🧠 Design Decisions](#-design-decisions) |
+| 14 | [🗄️ Database Schema](#️-database-schema) | 28 | [🤝 Contributing](#-contributing) |
+
+**Also:** [🛡️ Security Model](#️-security-model) · [⏱️ Rate Limits](#️-rate-limits) · [🔐 Security Disclosure](#-security-disclosure) · [📖 Glossary](#-glossary) · [📝 Changelog](#-changelog) · [📄 License](#-license) · [🙏 Acknowledgements](#-acknowledgements)
+
+</details>
+
+---
+
+## 🎯 Why SkillPath
+
+Most self-improvement content is **scattered**, **monolingual**, and **hard to act on**. SkillPath solves that:
+
+| Problem | SkillPath's Answer |
+|---|---|
+| 📚 **Too much theory** | **7 focused skills**, **3 stages**, **1 guided path** |
+| 🌐 **English-only content** | Native **Arabic (RTL) + English (LTR)** with runtime switch |
+| 🤔 **No starting point** | **Baseline assessment** tells you where to begin |
+| 📉 **No accountability** | **Progress tracking** + **Skill Passport** summary |
+| 🧊 **Cold feedback** | **AI Coach** (Ollama) answers questions on demand |
+| 🔒 **Cloud lock-in** | **Self-hosted** — SQLite + local Ollama, no third-party SaaS |
+| 🧩 **No structure** | **Three developmental stages** mirror real growth |
+
+```mermaid
+quadrantChart
+    title Why SkillPath — Design Priorities
+    x-axis "Cold / Impersonal" --> "Warm / Guided"
+    y-axis "Fragmented" --> "Cohesive"
+    quadrant-1 "SkillPath"
+    quadrant-2 "Theory-heavy"
+    quadrant-3 "Noise"
+    quadrant-4 "Friendly but shallow"
+    "SkillPath": [0.85, 0.9]
+    "SkillPath": [0.8, 0.85]
+    "Self-help books": [0.35, 0.55]
+    "Video courses": [0.6, 0.5]
+    "AI chatbots": [0.7, 0.3]
+    "Social feeds": [0.25, 0.15]
+```
 
 ---
 
@@ -165,7 +215,7 @@ graph TB
 ### Dependencies
 
 | Package | Version | Purpose |
-|---|---|:-:|
+|---|---|:-:|---|
 | `express` | ^5.1.0 | HTTP server & routing |
 | `helmet` | ^8.1.0 | Security headers & CSP |
 | `compression` | ^1.8.1 | Gzip responses |
@@ -178,9 +228,13 @@ graph TB
 
 ### Browser requirements
 
-- Modern evergreen browser (Chrome/Edge/Firefox/Safari — last 2 versions)
-- JavaScript enabled
-- Cookies enabled (session + trusted device)
+| Browser | Minimum |
+|---|:-:|
+| Chrome / Edge | Last 2 versions |
+| Firefox | Last 2 versions |
+| Safari | Last 2 versions |
+| JavaScript | **Required** |
+| Cookies | **Required** (session + trusted device) |
 
 ---
 
@@ -212,17 +266,19 @@ graph TD
     style D fill:#F59E0B,color:#fff
 ```
 
-### Skills → Stages Matrix
+### Skills → Stages → Covey Habits Matrix
 
-| # | Skill | Stage | Focus Area |
-|:-:|---|---|---|
-| 1 | Proactivity & Personal Responsibility | 🟢 Personal Independence | Ownership, initiative |
-| 2 | Strategic Planning & Goal Setting | 🟢 Personal Independence | Direction, vision |
-| 3 | Priorities & Time Management | 🟢 Personal Independence | Execution, focus |
-| 4 | Win-Win Thinking & Mutual Benefit | 🔵 Social Effectiveness | Collaboration mindset |
-| 5 | Effective Communication & Empathic Listening | 🔵 Social Effectiveness | Interpersonal skills |
-| 6 | Creative Collaboration & Teamwork | 🔵 Social Effectiveness | Team performance |
-| 7 | Self-Renewal & Continuous Growth | 🟠 Continuous Growth | Lifelong learning |
+| # | SkillPath Skill | Stage | Covey Habit (Inspiration) | Focus Area |
+|:-:|---|---|---|---|
+| 1 | Proactivity & Personal Responsibility | 🟢 Personal Independence | *Be Proactive* | Ownership, initiative |
+| 2 | Strategic Planning & Goal Setting | 🟢 Personal Independence | *Begin with the End in Mind* | Direction, vision |
+| 3 | Priorities & Time Management | 🟢 Personal Independence | *Put First Things First* | Execution, focus |
+| 4 | Win-Win Thinking & Mutual Benefit | 🔵 Social Effectiveness | *Think Win-Win* | Collaboration mindset |
+| 5 | Effective Communication & Empathic Listening | 🔵 Social Effectiveness | *Seek First to Understand, Then to Be Understood* | Interpersonal skills |
+| 6 | Creative Collaboration & Teamwork | 🔵 Social Effectiveness | *Synergize* | Team performance |
+| 7 | Self-Renewal & Continuous Growth | 🟠 Continuous Growth | *Sharpen the Saw* | Lifelong learning |
+
+> 💡 The three stages correspond to Covey's **Private Victory** (habits 1–3 → independence), **Public Victory** (habits 4–6 → interdependence), and **Renewal** (habit 7 → continuous growth).
 
 ---
 
@@ -288,7 +344,7 @@ flowchart LR
 | 💳 **Paid Plans** | Payment & subscriptions | ❌ Not available |
 | 📧 **Email Verification** | Production delivery | ⚠️ Requires provider |
 
-Legend: ✅ Available · ⚠️ Partial / requires config · ❌ Not available
+**Legend:** ✅ Available · ⚠️ Partial / requires config · ❌ Not available
 
 ---
 
@@ -303,6 +359,22 @@ Legend: ✅ Available · ⚠️ Partial / requires config · ❌ Not available
 | 💳 **Payments** | None | **Not available** |
 | 📧 **Email** | Dev: printed code | Production: **503** until provider |
 | 🗑️ **Account Deletion** | Manual (DB) | No self-serve endpoint yet |
+
+---
+
+## 🖼️ Screenshots
+
+> 📸 **Screenshots live in `Frontend/assets/images/screenshots/`.** Replace these placeholders with real captures.
+
+| View | Preview |
+|---|---|
+| 🏠 Home | `![Home](./Frontend/assets/images/screenshots/home.png)` |
+| 📚 Skills Catalog | `![Catalog](./Frontend/assets/images/screenshots/catalog.png)` |
+| 🛤️ Learning Path | `![Learning Path](./Frontend/assets/images/screenshots/path.png)` |
+| 📊 Baseline Assessment | `![Assessment](./Frontend/assets/images/screenshots/assessment.png)` |
+| 📔 Skill Passport | `![Passport](./Frontend/assets/images/screenshots/passport.png)` |
+| 🤖 AI Coach | `![AI Coach](./Frontend/assets/images/screenshots/coach.png)` |
+| 🌐 Arabic (RTL) | `![Arabic](./Frontend/assets/images/screenshots/arabic.png)` |
 
 ---
 
@@ -374,6 +446,33 @@ sequenceDiagram
     E-->>B: 200 { reply }
 ```
 
+### Deployment Topology
+
+```
+┌──────────────────────────────────────────────────────────────────────┐
+│                         🌍 Public Internet                          │
+└──────────────────────────────────────────────────────────────────────┘
+                              │  HTTPS (443)
+                              ▼
+┌──────────────────────────────────────────────────────────────────────┐
+│  ⚡ Reverse Proxy (Nginx / Caddy)  ·  TLS termination               │
+└──────────────────────────────────────────────────────────────────────┘
+                              │  HTTP (3000)
+                              ▼
+┌──────────────────────────────────────────────────────────────────────┐
+│  ⚙️  Node.js 22.13+  ·  Express 5  ·  Helmet · Rate-limit           │
+│  ┌───────────────┐  ┌───────────────┐  ┌──────────────────────┐     │
+│  │  Static UI    │  │  Auth / API   │  │  AI Coach proxy      │     │
+│  └───────────────┘  └───────────────┘  └──────────────────────┘     │
+└──────────────────────────────────────────────────────────────────────┘
+         │                       │                       │
+         ▼                       ▼                       ▼
+┌─────────────────┐   ┌────────────────────┐   ┌────────────────────┐
+│  💾 SQLite      │   │  🖼️ Data/Uploads/  │   │  🤖 Ollama         │
+│  Data/*.db      │   │  (WebP avatars)    │   │  127.0.0.1:11434   │
+└─────────────────┘   └────────────────────┘   └────────────────────┘
+```
+
 ---
 
 ## 📁 Project Structure
@@ -401,6 +500,7 @@ skillpath/
 │   │   └── 404.html
 │   └── assets/
 │       ├── images/
+│       │   └── screenshots/  ← README previews
 │       ├── css/
 │       └── js/
 │
@@ -416,6 +516,17 @@ skillpath/
 ```
 
 > ⚠️ **Security note:** The folder is named `Securty` (not `Security`) in the codebase — keep it as-is to match `server.js` and `start.js` imports.
+
+### Files at a glance
+
+| File | Role | ~Size |
+|---|---|:-:|
+| `start.js` | Boots backend, waits, opens browser | small |
+| `Backend/server.js` | Express app, auth, API, static | **large** |
+| `Frontend/Pages/*.html` | Static HTML pages | medium |
+| `Frontend/assets/css/*` | Dark theme + responsive | medium |
+| `Frontend/assets/js/*` | UI logic + API calls | medium |
+| `Data/AI/systemprompt.md` | AI Coach prompt | small |
 
 ---
 
@@ -533,6 +644,51 @@ All endpoints return JSON. Errors use `{ error: { code, message, requestId } }`.
 | `sp-msgs` | Practice messages |
 | `sp-coach` | AI Coach history |
 
+### 📋 curl examples
+
+**Signup — request code**
+```bash
+curl -X POST http://localhost:3000/api/auth/signup/request \
+  -H "Content-Type: application/json" \
+  -d '{"email":"me@example.com","name":"Laith","password":"CorrectHorseBatteryStaple!"}'
+```
+
+**Verify code → receive session cookie**
+```bash
+curl -i -X POST http://localhost:3000/api/auth/verify-code \
+  -H "Content-Type: application/json" \
+  -c cookies.txt \
+  -d '{"email":"me@example.com","purpose":"signup","code":"123456"}'
+```
+
+**Fetch current user**
+```bash
+curl http://localhost:3000/api/me -b cookies.txt
+```
+
+**Save progress**
+```bash
+curl -X PUT http://localhost:3000/api/me/data \
+  -b cookies.txt \
+  -H "Content-Type: application/json" \
+  -d '{"key":"sp-prog","value":{"skill1":true,"skill2":false}}'
+```
+
+**Ask the AI Coach**
+```bash
+curl -X POST http://localhost:3000/api/ai/chat \
+  -b cookies.txt \
+  -H "Content-Type: application/json" \
+  -d '{"message":"How do I start with habit 3?"}'
+```
+
+**Upload avatar**
+```bash
+curl -X POST http://localhost:3000/api/me/avatar \
+  -b cookies.txt \
+  -F "avatar=@./me.jpg"
+```
+
 ---
 
 ## 🗄️ Database Schema
@@ -611,6 +767,21 @@ PRAGMA busy_timeout = 5000;     -- 5s lock wait
 - Expired `sessions`
 - Expired `trusted_devices`
 - Expired `verification_codes`
+
+### Backup & restore
+
+```bash
+# Backup (SQLite WAL safe — copies db + wal + shm)
+sqlite3 Data/SkillPath.db ".backup 'backup-$(date +%F).db'"
+
+# Restore
+sqlite3 Data/SkillPath.db ".restore 'backup-2025-01-01.db'"
+
+# Or archive the whole Data folder (recommended for uploads too)
+tar czf skillpath-data-$(date +%F).tar.gz Data/
+```
+
+> 🔐 **Encrypt backups at rest.** The database contains personal data (emails, names, hashed passwords, progress).
 
 ---
 
@@ -718,6 +889,12 @@ OLLAMA_MODEL=llama3.2
 
 > 🔐 **Production:** Startup **rejects** missing or non-HTTPS `APP_ORIGIN`, and rejects short/predictable secrets.
 
+### Generate strong secrets
+
+```bash
+node -e "console.log(require('crypto').randomBytes(48).toString('base64url'))"
+```
+
 ---
 
 ## 🚀 Getting Started
@@ -747,17 +924,17 @@ flowchart LR
 | **OS** | macOS · Linux · Windows |
 | **Ollama** | Optional — required only for AI Coach |
 
-### Install & Run
-
-**1. Install backend dependencies:**
+### Quick Start
 
 ```bash
+# 1. Clone
+git clone <your-repo-url> skillpath
+cd skillpath
+
+# 2. Install backend deps
 npm run install:backend
-```
 
-**2. Start SkillPath:**
-
-```bash
+# 3. Start (health-check + browser opens)
 npm start
 ```
 
@@ -765,17 +942,30 @@ npm start
 > 🛰️ On startup the server prints LAN URLs you can open from other devices.
 > ⏹️ Press `Ctrl + C` to stop.
 
-**3. Start server only (no browser):**
+### Server only (no browser)
 
 ```bash
 npm run start:server
+```
+
+### Start Ollama (optional, for AI Coach)
+
+```bash
+# Install once
+curl -fsSL https://ollama.com/install.sh | sh
+
+# Pull the default model
+ollama pull llama3.2
+
+# Ollama runs on http://127.0.0.1:11434
+ollama list
 ```
 
 ---
 
 ## 📜 Available Scripts
 
-From the repository root:
+### From the repository root
 
 | Command | Action |
 |---|---|
@@ -784,7 +974,7 @@ From the repository root:
 | `npm run install:backend` | Install backend dependencies |
 | `npm run dev` | Backend in dev mode |
 
-From `Backend/`:
+### From `Backend/`
 
 | Command | Action |
 |---|---|
@@ -850,6 +1040,99 @@ flowchart TD
 | `/readyz` | SQLite readiness | ❌ |
 | `/api/health` | Service + AI status | ❌ |
 
+### Option A — PM2 (bare-metal)
+
+```bash
+npm install -g pm2
+pm2 start Backend/server.js --name skillpath --env production
+pm2 save
+pm2 startup
+```
+
+### Option B — systemd
+
+```ini
+# /etc/systemd/system/skillpath.service
+[Unit]
+Description=SkillPath
+After=network.target
+
+[Service]
+Type=simple
+User=skillpath
+WorkingDirectory=/opt/skillpath/Backend
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+EnvironmentFile=/opt/skillpath/Securty/.env
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```bash
+sudo systemctl enable --now skillpath
+```
+
+### Option C — Docker
+
+```dockerfile
+# Dockerfile
+FROM node:22.13-alpine
+WORKDIR /app
+
+COPY Backend/package*.json ./
+RUN npm ci --omit=dev
+
+COPY Backend ./Backend
+COPY Frontend ./Frontend
+COPY Data ./Data
+
+ENV NODE_ENV=production
+EXPOSE 3000
+
+CMD ["node", "Backend/server.js"]
+```
+
+```yaml
+# docker-compose.yml
+services:
+  skillpath:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./Securty/.env
+    volumes:
+      - skillpath-data:/app/Data
+    restart: unless-stopped
+
+volumes:
+  skillpath-data:
+```
+
+> ⚠️ Ollama typically runs **outside** the container. Point `OLLAMA_BASE_URL` at the host (e.g. `http://host.docker.internal:11434` on Docker Desktop).
+
+### Option D — Nginx reverse proxy (reference)
+
+```nginx
+server {
+    listen 443 ssl http2;
+    server_name skillpath.example.com;
+
+    ssl_certificate     /etc/letsencrypt/live/skillpath.example.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/skillpath.example.com/privkey.pem;
+
+    client_max_body_size 6m;
+
+    location / {
+        proxy_pass http://127.0.0.1:3000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+```
+
 ---
 
 ## 💾 Data Retention
@@ -866,6 +1149,75 @@ flowchart TD
 
 ---
 
+## 🧪 Testing
+
+| Layer | How to test |
+|---|---|
+| 🔌 **API** | `curl` examples in [API Reference](#-api-reference) |
+| 🌐 **Health** | `curl http://localhost:3000/healthz` · `/readyz` · `/api/health` |
+| 🖥️ **UI** | Manual walk-through in **AR** + **EN** at desktop + mobile widths |
+| 🤖 **AI Coach** | `curl -X POST /api/ai/chat -b cookies.txt -d '{"message":"hi"}'` |
+| 🔐 **Auth** | Sign up → verify code → `/api/me` → logout → re-login with device trust |
+| 🖼️ **Uploads** | Upload JPG/PNG/WebP/GIF ≤ 5 MB → confirm WebP output |
+| 🛡️ **Security** | Trigger 429 · confirm CSP · verify origin checks on POST/PUT/DELETE |
+
+> 🧭 **No automated test suite yet** — see [Roadmap](#️-roadmap).
+
+---
+
+## ♿ Accessibility
+
+SkillPath targets **WCAG 2.2 AA**:
+
+| Area | Implementation |
+|---|---|
+| 🎨 **Contrast** | Dark theme tuned for AA body contrast |
+| ⌨️ **Keyboard** | Full navigation without mouse |
+| 🏷️ **Labels** | Form fields labelled; buttons have accessible names |
+| 🌐 **i18n** | `lang` + `dir` attributes on `<html>` |
+| 🎯 **Focus** | Visible focus rings |
+| 🖼️ **Images** | Alt text on decorative and informative images |
+| 🧭 **Landmarks** | Header, main, nav, footer |
+
+> ♿ **Contributing:** verify AR + EN, keyboard-only, and mobile widths before opening a PR.
+
+---
+
+## 📊 Monitoring
+
+### Health endpoints
+
+```bash
+curl -sf http://localhost:3000/healthz && echo "UP"
+curl -sf http://localhost:3000/readyz  && echo "READY"
+curl -sf http://localhost:3000/api/health | jq
+```
+
+### Logs
+
+- `start.js` prints startup URLs, health probes, and spawned-server output.
+- `Backend/server.js` logs request IDs, auth events (masked), and errors.
+- **Verification codes** are logged in **development** as structured JSON with a masked email — never in production.
+
+### What to watch
+
+| Signal | Why |
+|---|---|
+| 🔴 `/healthz` failures | Server down |
+| 🟡 `/readyz` failures | SQLite lock or disk issue |
+| 📈 429 spikes | Rate-limit hit — possible abuse |
+| 🖼️ Upload errors | Sharp failure or invalid files |
+| 🤖 502/504 on `/api/ai/chat` | Ollama unreachable |
+| 🗄️ Disk usage of `Data/` | SQLite WAL + uploads growth |
+
+### Suggested tooling
+
+- **Uptime:** UptimeRobot / Better Stack / Healthchecks.io → `/healthz`
+- **Metrics:** `pm2 monit` · `docker stats` · `htop`
+- **Logs:** `journalctl -u skillpath -f` (systemd) · `pm2 logs` · `docker compose logs -f`
+
+---
+
 ## 🩺 Troubleshooting
 
 <details>
@@ -879,6 +1231,7 @@ Run `npm run install:backend` once from the repository root, then `npm start` ag
 <summary>❌ "SkillPath did not become ready within 20 seconds"</summary>
 
 Check the server output above. Verify:
+
 - `PORT` is not in use: `lsof -i :3000` (macOS/Linux)
 - `Data/` is writable
 - Node version is **22.13+**: `node --version`
@@ -937,6 +1290,20 @@ Sessions last **30 days**. The **trusted device** cookie also lasts 30 days, so 
 
 </details>
 
+<details>
+<summary>❌ 429 RATE_LIMITED</summary>
+
+You've exceeded the per-route limit — see [Rate Limits](#️-rate-limits). Wait for the window to reset (usually 1–15 min).
+
+</details>
+
+<details>
+<summary>❌ Docker container can't reach Ollama</summary>
+
+Ollama runs on the host. Set `OLLAMA_BASE_URL=http://host.docker.internal:11434` (Docker Desktop) or use your host's LAN IP.
+
+</details>
+
 ---
 
 ## ❓ FAQ
@@ -990,6 +1357,27 @@ An email provider must be integrated. Until then, production auth returns `503 C
 
 </details>
 
+<details>
+<summary>Is my password stored in plaintext?</summary>
+
+**No.** Passwords are hashed with **bcryptjs** (cost 12). Verification codes are **HMAC-SHA256** hashed.
+
+</details>
+
+<details>
+<summary>Can I export my data?</summary>
+
+Not built-in yet — you can read from `Data/SkillPath.db` (tables: `users`, `user_data`) or use the API (`GET /api/me`).
+
+</details>
+
+<details>
+<summary>Does it work offline?</summary>
+
+The **UI and API** work on your LAN without internet. The **AI Coach** needs Ollama running locally (no internet required if the model is pulled).
+
+</details>
+
 ---
 
 ## 🗺️ Roadmap
@@ -1007,12 +1395,60 @@ timeline
         Dated activity history : 📅 Planned
         Practice choice persistence : 💾 Planned
         Verified mastery score : 🎯 Planned
+        Automated test suite : 🧪 Planned
     section Later
         Self-serve account deletion : 🗑️ Planned
         Trainer verification : 👥 Planned
         Paid plans : 💳 Planned
         Mobile app : 📱 Exploring
+        Data export : 📦 Planned
 ```
+
+---
+
+## 🧠 Design Decisions
+
+<details>
+<summary><b>Why SQLite (not Postgres)?</b></summary>
+
+Single-file, zero-ops, WAL mode gives concurrent reads — perfect for a self-hosted learning platform. Easy backups (`.backup`), easy migrations.
+
+</details>
+
+<details>
+<summary><b>Why HMAC-hashed tokens (not JWT)?</b></summary>
+
+Server-side sessions are **revocable** and **simple**. The token is opaque, hashed at rest, and expires on a schedule — no key-rotation drama.
+
+</details>
+
+<details>
+<summary><b>Why a trusted-device cookie?</b></summary>
+
+The 6-digit code adds friction. Re-prompting only on **new devices** balances security with usability.
+
+</details>
+
+<details>
+<summary><b>Why Ollama for the AI Coach?</b></summary>
+
+Local, private, and server-configurable — no API keys required to run, no prompt data leaves your machine.
+
+</details>
+
+<details>
+<summary><b>Why Sharp → WebP for avatars?</b></summary>
+
+Smaller files, consistent format, strips metadata, validates magic bytes. Prevents common upload-based attacks.
+
+</details>
+
+<details>
+<summary><b>Why static HTML/CSS/JS (no React)?</b></summary>
+
+Zero build step, tiny attack surface, instant deploys. Fits a **learning platform** where content matters more than component churn.
+
+</details>
 
 ---
 
@@ -1033,12 +1469,52 @@ Contributions are welcome! Please:
 - 📱 Verify mobile and desktop layouts
 - ♿ Preserve WCAG 2.2 AA (contrast, labels, keyboard)
 - 📝 Update `Backend/README.md` when changing routes or env vars
+- 🧭 Keep PRs small and focused — one concern per PR
+
+### Commit message convention
+
+```
+<type>(<scope>): <short description>
+
+feat(api): add /api/me/data validation
+fix(auth): prevent OTP replay after window
+docs(readme): add curl examples
+chore(deps): bump express to 5.1.x
+```
+
+---
+
+## 🔐 Security Disclosure
+
+Please **do not open public issues** for security vulnerabilities.
+
+- 📧 Email the maintainer directly (see the repo owner profile)
+- 🕒 Expect a reply within **72 hours**
+- 🚫 Please do not publicly disclose until a fix is released
+- 🙏 Credit will be given in the changelog (unless you prefer anonymity)
+
+---
+
+## 📖 Glossary
+
+| Term | Meaning |
+|---|---|
+| **Skill** | One of the seven core capabilities in the SkillPath framework |
+| **Stage** | A developmental phase grouping related skills (1–3) |
+| **Skill Passport** | Printable summary of a user's activity and progress |
+| **Trusted device** | A browser that skips the 6-digit code on login |
+| **AI Coach** | An Ollama-backed conversational assistant |
+| **`sp-prog`** | `user_data` key storing learning progress |
+| **`sp-prefs`** | `user_data` key storing UI preferences |
+| **WAL** | SQLite Write-Ahead Log — concurrent read mode |
+| **HMAC** | Hash-based message authentication code (used for tokens & OTP) |
 
 ---
 
 ## 📝 Changelog
 
 ### v1.0.0 — Current
+
 - 🎉 Initial release
 - 🌐 Bilingual UI (AR RTL / EN LTR)
 - 📚 7-skill framework · 3 stages
@@ -1076,7 +1552,21 @@ quadrantChart
 
 ---
 
-## 📚 References & Acknowledgements
+## 📄 License
+
+```
+SkillPath — Copyright © 2025 — All Rights Reserved
+```
+
+**License type:** Private (see repository owner)
+
+- ✅ Personal and educational use
+- ⚠️ Commercial redistribution requires **written permission**
+- 📖 The underlying *seven-habits* framework is **owned by its respective rights holder** — see [Sources & Attribution](#-sources--attribution)
+
+---
+
+## 🙏 Acknowledgements
 
 <div align="center">
 
@@ -1098,15 +1588,34 @@ The 7 Habits of Highly Effective People.
 First published in 1998.
 ```
 
+**Also thanks to:**
+
+- 🌐 **Node.js** — for the built-in `node:sqlite`
+- ⚡ **Express** — for the minimal, stable routing
+- 🛡️ **Helmet** — for sane defaults
+- 🖼️ **Sharp** — for reliable image processing
+- 🤖 **Ollama** — for making local AI accessible
+
 **Disclaimer:** SkillPath is an **independent educational platform** inspired by the principles of *The 7 Habits of Highly Effective People*. It is **not officially affiliated with, endorsed by, or published by** the author, his estate, or any rights holder. The framework is presented for **educational and personal-development purposes** only.
 
 ---
 
 <div align="center">
 
-**SkillPath** · Bilingual learning for real-life skills
-_Seven skills. Three stages. One guided path._
+```text
+  ╭──────────────────────────────────────────────────────╮
+  │                                                      │
+  │   Seven skills. Three stages. One guided path.      │
+  │                                                      │
+  │   🌐  العربية · English                              │
+  │   🤖  AI Coach     ·  📔 Skill Passport              │
+  │   🛡️  Secure       ·  🏠 Self-hosted                 │
+  │                                                      │
+  ╰──────────────────────────────────────────────────────╯
+```
 
-**Inspired by _The 7 Habits of Highly Effective People_ — Stephen R. Covey (1998)**
+**[⬆ Back to top](#-skillpath)**
+
+*Made with ❤️ · Inspired by Stephen R. Covey (1998)*
 
 </div>
